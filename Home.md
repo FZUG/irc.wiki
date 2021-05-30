@@ -1,0 +1,3 @@
+The official IRC channel of FZUG is `#fedora-zh` at the Libera.Chat IRC network. The one at freenode is being phased out.
+
+The IRC channel is two-way bridged to the Telegram group `@fedorazh` via the tg-fzh bot at IRC and fzugbot at Telegram. The source code of the bots is TeleIRC. To get infra support in case the bridge is not working correctly, we should file an issue at https://pagure.io/sig-teleirc/infrastructure/issue. The IRC side setup should be something like https://pagure.io/sig-teleirc/infrastructure/issue/26#comment-655389.
