@@ -15,6 +15,10 @@ The IRC channel is two-way bridged to the Telegram group `@fedorazh` via the tg-
 
 TBD
 
+## User Doc
+
+中文指南：https://fedoraproject.org/wiki/How_to_use_IRC/zh-cn
+
 ## Admin Cheatsheet
 
 ### Daily
