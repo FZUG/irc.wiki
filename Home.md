@@ -45,6 +45,13 @@ Refs:
 - http://help.dal.net/events/servhelp/annoyances.html
 - https://gist.github.com/jjasghar/257263196a8219490252
 
+## Manage Admin
+
+Need at least `+f` privilege to do this:
+```
+/msg chanserv flags #fedora-zh nick/host +ARfiorstv
+```
+
 ## Channel Setup
 
 File issues to #fedora irc admins at https://pagure.io/irc/
