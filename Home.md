@@ -52,6 +52,13 @@ Need at least `+f` privilege to do this:
 /msg chanserv flags #fedora-zh nick/host +ARfiorstv
 ```
 
+Current admins:
+- alick
+- zsun
+- asaba
+
+Besides, there are fedora wide admins: nirik, nb, spot
+
 ## Channel Setup
 
 File issues to #fedora irc admins at https://pagure.io/irc/
